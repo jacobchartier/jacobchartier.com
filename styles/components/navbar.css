@@ -1,0 +1,64 @@
+nav {
+    background-color: #00000080;
+    backdrop-filter: blur(20px);
+
+    color: #FFFFFF;
+    font-family: 'Fira Sans';
+    vertical-align: middle;
+
+    z-index: 10;
+    position: fixed;
+    align-content: center;
+    margin: 0;
+    padding: 0 5vw;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100px;
+
+    .nav-brand {
+        float: left;
+
+        display: flex;
+        flex-direction: column;
+
+        .brand-name {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-family: 'Fira Sans';
+            font-size: 24px;
+            font-weight: 900;
+
+            margin: 0;
+            padding: 0;
+        }
+
+        .brand-message {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-family: 'Fira Mono';
+            font-size: 14px;
+            font-weight: 500;
+
+            margin: 0;
+            padding: 0;
+        }
+    }
+
+    .nav-menu {
+        float: right;
+
+        margin: 4px;
+        padding: 0;
+
+        .menu-link {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-family: 'Fira Sans';
+            font-size: 20px;
+            font-weight: 500;
+
+            margin: 0 0 0 15px;
+        }
+    }
+}
