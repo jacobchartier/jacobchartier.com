@@ -30,8 +30,7 @@ section::before {
     content: '';
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at 60% 50%, transparent, transparent 35%), 
-                radial-gradient(circle at 20% 70%, #ff000080, transparent 25%);
+    background: radial-gradient(circle at 30% 70%, #ff000080, transparent 25%);
     z-index: 3;
     filter: blur(60px); /* Slightly reduced blur for sharper colors */
 }
@@ -43,4 +42,22 @@ main::after {
     background: linear-gradient(135deg, rgba(2, 2, 2, 0.8), rgba(0, 0, 0, 0.8));
     z-index: 2;
     mix-blend-mode: screen; /* Enhances the brightness of the colors */
+}
+
+
+@media screen and (max-width: 1024px) {
+
+    nav {
+        .nav-menu {
+            width: 70px;
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .menu-link {
+                display: none;
+            }
+        }
+    }
 }
