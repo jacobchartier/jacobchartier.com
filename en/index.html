@@ -1,30 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <!-- Page decoration -->
         <title>Portfolio | Jacob Chartier</title>
         <link rel="shortcut icon" href="/assets/icons/favicon.ico" type="image/x-icon">
 
-        <!-- Metadata -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
-        <!-- Styles and scripts -->
-        <link rel="stylesheet" href="/styles/main.css">
+        <link rel="stylesheet" href="https://cdn.jacobchartier.com/styles/base.css">
+        <link rel="stylesheet" href="/styles/base.css">
+        <link rel="stylesheet" href="https://cdn.jacobchartier.com/styles/components.css">
+        
         <link rel="stylesheet" href="/styles/pages/index.css">
 
-        <script type="module" src="/scripts/components-loader.js" defer></script>
+        <script type="module" src="/scripts/animations.js" defer></script>
+        <script type="module" src="https://cdn.jacobchartier.com/scripts/load-components.js" defer></script>
 
         <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
     </head>
     <body>
-        <nav></nav>
+        <nav data-motd="Portfolio"></nav>
 
         <main>
-            <header>
-                <h1>Welcome!</h1>
-                <p>I’m <span style="font-weight: 900;">Jacob Chartier</span>, a programming enthusiast specializing in video game development. I love designing engaging interactive experiences and tackling technical challenges to bring unique worlds to life. Explore my projects, learn more about my journey, and feel free to reach out to collaborate or share your ideas.</p>
-            </header>
+            <div class="alert">
+                <h4 class="title"><i class="fa-solid fa-triangle-exclamation"></i> Maintenance</h4>
+                <br>
+                <p class="description">The website is currently under maintenance mode, come back later to see the content.</p>
+                <br>
+                <p class="description">Another way to see my work is via my github and linkedin</p>
+                <br>
+                <p class="description"><a href="https://linkedin.com/in/jacobchartier">LinkedIn</a> | <a href="https://github.com/jacobchartier">GitHub</a></p>
+            </div>
+            <div class="alert">
+                <h4 class="title"><i class="fa-solid fa-screwdriver-wrench"></i> Under construction</h4>
+                <br>
+                <p class="description">This page or section is currently being worked on, come back later to see the content.</p>
+            </div>
         </main>
 
         <footer></footer>
