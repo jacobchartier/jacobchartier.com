@@ -1,0 +1,62 @@
+
+main {
+    background: linear-gradient(45deg, #0004ff, #ff0000);
+    backdrop-filter: blur(20px);
+}
+
+header {
+    overflow-x: hidden; 
+    background: #000000DA;
+    backdrop-filter: blur(20px);
+
+    height: 100%;
+
+    color: #FFFFFF;
+    font-family: 'Fira Sans';
+
+    user-select: none;
+
+    .temp {
+        position: absolute;
+        transform: translate(-50%, -50%);
+        top: 40%;
+        left: 50%;
+        
+    }
+
+    h1{
+        width: 440px;
+        color: #fff454;
+        text-align: center;
+    }
+
+    p {
+        width: 440px;
+        color: #fff454;
+        text-align: justify;
+    }
+
+    .fp-notice {
+        width: 440px;
+        position: relative; 
+        transform: translateX(-50%);
+        left: 50%;
+
+        p {
+            text-align: justify;
+            padding: 5px 0;
+        }
+    }
+
+    .fp-card {
+        background: #18142c;
+        backdrop-filter: blur(20px);
+
+        border-radius: 15px;
+        padding: 25px;
+    }
+}
+
+footer::after {
+    background: #FF0000;
+}
