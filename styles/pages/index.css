@@ -1,0 +1,51 @@
+body {
+    background: linear-gradient(45deg, #0004ff, #ff0000) fixed;
+    max-width: 100vw;
+
+    nav {
+        background: #ffffff00;
+    }
+
+    main {
+        background: #000000DA;
+        backdrop-filter: blur(20px);
+
+        padding: 100px 5vw;
+
+        section {
+            margin: 20px 0;
+            width: 100%;
+            padding: 25px;
+            border: 1px solid #ffffff13;
+            border-radius: 15px;
+            background: #0f0f0f;
+            backdrop-filter: blur(20px);
+            box-shadow: 5px 5px 10px #000000;
+
+            h1 {
+                font-family: 'Fira Sans';
+                color: #ffffff
+            }
+        }
+
+        #test {
+            margin: 20px 0;
+            width: 100%;
+            padding: 25px;
+            border: 1px solid #ffffff13;
+            border-radius: 15px;
+            background: #0d0e1f;
+            backdrop-filter: blur(20px);
+            box-shadow: 5px 5px 10px #000000;
+
+            h1 {
+                font-family: 'Fira Sans';
+                color: #ffffff
+            }
+        }
+    }
+}
+
+footer {
+    width: 100%;
+}
