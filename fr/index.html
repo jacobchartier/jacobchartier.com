@@ -12,71 +12,80 @@
         
         <link rel="stylesheet" href="/styles/pages/index.css">
 
-        <script type="module" src="/scripts/animations.js" defer></script>
-        <script type="module" src="https://cdn.jacobchartier.com/scripts/load-components.js" defer></script>
+        <script type="module" src="https://cdn.jacobchartier.com/scripts/load-components.js"></script>
+        <script src="/scripts/charts.js" defer></script>
 
         <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
     </head>
     <body>
         <nav data-motd="Portfolio"></nav>
 
-        <aside>
+        <aside id="profile">
             <img class="avatar" src="https://cdn.jacobchartier.com/resources/images/avatar.png" alt="avatar">
-            <br><br><br>
             <h1>Jacob Chartier</h1>
             <h2>Développeur de jeux vidéo</h2>
-            <br><br>
             <div class="socials">
                 <a href="mailto:contact@jacobchartier.com" class="link-test"><i class="fa-solid fa-envelope"></i></a> 
                 <a href="https://linkedin.jacobchartier.com" class="link-test"><i class="fa-brands fa-linkedin-in"></i></a>
                 <a href="https://github.jacobchartier.com" class="link-test"><i class="fa-brands fa-github"></i></a>
             </div>
         </aside>
+
         <main>
-            <section class="experience">
+            <section id="about">
+                <h1>À propos</h1>
+                <p>Passionné par le développement de jeux vidéo, je crée des expériences interactives en mettant l'accent sur le gameplay et les systèmes innovants. Fort d’une expérience en programmation avec Unity et mon propre moteur en C#, j’ai travaillé sur plusieurs projets, dont des jeux en 2D et en 3D. Mon objectif est de concevoir des mondes ouverts immersifs et captivants. Toujours à la recherche de nouveaux défis, j’aime explorer les mécaniques de jeu et optimiser les performances pour offrir la meilleure expérience possible aux joueurs.</p>
+            </section>
+
+            <section id="experience">
                 <header>
-                    <div class="section-title">
-                        <h1>Expériences</h1>
-                    </div>
-                    <div class="section-settings">
-                        <button id="btn-academic-background">Academic</button>
-                        <button id="btn-professionnal-background">Professionnel</button>
+                    <h1>Expérience</h1>
+                    <div class="filters">
+                        <button class="btn-text">Professionnel</button>
+                        <button class="btn-text">Académique</button>
                     </div>
                 </header>
+                <div id="sub-section">
+                    <div class="experience-container">
+                        <h4>McDonald's</h4>
+                        <p>Gérant de quart</p>
+                    </div>
+                    <div class="experience-row">
+                        <h4>Plaisirs Gastronomiques</h4>
+                        <p>Journalier de production</p>
+                    </div>
+                </div>
             </section>
 
             <section id="projects">
-                <h1>À propos</h1>
-                <p class="text">Passionné par le développement de jeux vidéo, je crée des expériences interactives en mettant l'accent sur le gameplay et les systèmes innovants. Fort d’une expérience en programmation avec Unity et mon propre moteur en C#, j’ai travaillé sur plusieurs projets, dont des jeux en 2D et en 3D. Mon objectif est de concevoir des mondes ouverts immersifs et captivants. Toujours à la recherche de nouveaux défis, j’aime explorer les mécaniques de jeu et optimiser les performances pour offrir la meilleure expérience possible aux joueurs.</p>
+                <header>
+                    <h1>Projets</h1>
+                    <div class="filters">
+                        <button class="btn-icon"><i class="fa-solid fa-filter"></i></button>
+                    </div>
+                </header>
+                <p>Voici les différents projets sur lesquels j'ai travaillés</p>
+
+                
+                <div class="projects-layout">
+                    <div class="card ct">
+                        <h4>Connection Terminated</h4>
+                    </div>
+                    <div class="card mt">
+                        <h4>Multiplayer Test</h4>
+                    </div>
+                    <div class="card rs">
+                        <h4>Rythmic Slash</h4>
+                    </div>
+                    <div class="card tlb">
+                        <h4>The Last Bite</h4>
+                    </div>
+                </div>
             </section>
-            <br>
-            <section id="projects">
-                <h1>Expériences</h1>
-                <p class="text">Passionné par le développement de jeux vidéo, je crée des expériences interactives en mettant l'accent sur le gameplay et les systèmes innovants. Fort d’une expérience en programmation avec Unity et mon propre moteur en C#, j’ai travaillé sur plusieurs projets, dont des jeux en 2D et en 3D. Mon objectif est de concevoir des mondes ouverts immersifs et captivants. Toujours à la recherche de nouveaux défis, j’aime explorer les mécaniques de jeu et optimiser les performances pour offrir la meilleure expérience possible aux joueurs.</p>
-            </section>
-            <br>
-            <section id="projects">
-                <h1>Projets</h1>
-            </section>
-            <section id="projects">
-                <div class="project-tlb">
-                    <h2>The Last Bite</h2>
-                    <p>C#</p>
-                    <img src="https://cdn.jacobchartier.com/resources/images/thelastbite-logo.png" alt="" srcset="">
-                </div>
-                <div class="project-rs">
-                    <h2>Rythmic Slash</h2>
-                    <p><i class="fa-brands fa-unity"></i></p>
-                    <img src="https://cdn.jacobchartier.com/resources/images/rythmicslash-logo.png" alt="" srcset="">
-                </div>
-                <div class="project-ct">
-                    <h2>Connection Terminated</h2>
-                    <p><i class="fa-brands fa-unity"></i></p>
-                </div>
-                <div class="project-mt">
-                    <h2>Multiplayer Test</h2>
-                    <p><i class="fa-brands fa-unity"></i></p>
-                </div>
+
+            <section id="testimonial">
+                <h1>Témoignages</h1>
+                <p>Bientot disponible!</p>
             </section>
         </main>
 

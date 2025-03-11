@@ -1,234 +1,84 @@
-body {
-    background: linear-gradient(45deg, #0004ff, #ff0000) fixed;
-}
+@import url('https://cdn.jacobchartier.com/styles/layouts/page-sidenav.css');
+@import url('https://cdn.jacobchartier.com/styles/backgrounds/gradient-blue-red.css');
 
-nav {
-    background: #00000000 !important;
-}
+/* Experience section styling */
 
-aside {
-    float: left;
-    z-index: 4;
-    padding: 140px 5vw;
-    position: fixed;
-    h1 {
-        font-family: 'Fira Sans';
-        color: #ffffff;
-        list-style: none;
-        font-weight: 900;
-        font-size: 24px;
-        text-decoration: none;
-        padding: 0 0 5px 0;
-    }
-
-    h2 {
-        font-family: 'Fira Sans';
-        font-weight: 500;
-        font-size: 20px;
-        color: #e0e0e0;
-        list-style: none;
-        text-decoration: none;
-        padding: 0 0 5px 0;
-    }
-    
-}
-
-main {
-    float: right;
-    background: #000000DA;
-    backdrop-filter: blur(20px);
-    padding: 140px 5vw 0 22%;
-
-    section {
-        margin: 0 0 40px 0;
-        width: 100%;
-        padding: 25px;
-        border-radius: 7px;
-        background: #0f0f0f;
-        backdrop-filter: blur(20px);
-
+section {
+    header {
         h1 {
-            font-family: 'Fira Sans';
-            color: #ffffff;
+            float: left;
         }
 
-        p {
-            font-family: 'Fira Sans';
-            color: #ffffff;
-            text-align: justify;
-            margin: 10px 0;
-        };
-    }
-
-    #test {
-        margin: 20px 0;
-        width: 100%;
-        padding: 25px;
-        border: 1px solid #ffffff13;
-        border-radius: 7px;
-        background: #0d0e1f;
-        backdrop-filter: blur(20px);
-
-        h1 {
-            font-family: 'Fira Sans';
-            color: #ffffff
+        div.filters {
+            float: right;
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
         }
     }
 }
 
-.avatar {
-    border-radius: 50%;
-    width: 250px;
+
+.btn-text {
+    border-style: none;
+    background: none;
+
+    color: var(--primary-color);
+    font-family: var(--primary-font);
+    font-size: 16px;
+    font-weight: 700;
 }
 
-.link-test {
-    color: #ffffff;
-    text-decoration: none;
 
-    background-color: #0f0f0f;
+
+
+
+
+
+.projects-layout {
+    display: grid;
+    max-width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+
+
+
+.card {
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    height: auto;
+    aspect-ratio: 16 / 9;
     padding: 10px;
-    border-radius: 7px;
+
+    h4 {
+        font-size: 24px;
+    }
 }
 
-.link-test:hover {
-    color: #ffffff;
-    
+.ct {
+    background-image: url('/shop.png');
 }
 
-footer {
-    width: 100%;
+.mt {
+    background-image: url('/showcase.png');
 }
 
-.project {
+.rs {
+    background-image: url('/gameplay.png');
 }
 
-#projects {
-    background: transparent;       
-    backdrop-filter: none;
+.tlb {
+    background-image: url('/gameplay2.png');
+}
 
-    padding: 0;
+.lang-tags {
     display: flex;
-    flex-direction: row;
-    gap: 20px;
-    flex-basis: 30%;
-    flex-wrap: wrap;
-
-    font-family: 'Fira Sans';
-    color: #ffffff;
-
-    .project-tlb {
-        background-image: url('/gameplay2.png');
-        background-size: cover;
-        background-position: center;
-        border-radius: 7px;
-        padding: 25px;
-
-        width: calc(33.33% - 15px);
-        height: 250px;
-
-        .link-test {
-            position: relative;
-
-            top: 62%; 
-            right: 10px;
-            color: #ffffff;
-            text-decoration: none;
-            background-color: #0f0f0f;
-            padding: 10px;
-            border-radius: 7px;
-        }
-
-        img {
-            position: relative;
-            top: 50%;
-            left: 90%;
-            width: 50px;
-            height: auto;
-        };
-    }
-
-    .project-rs {
-        background-image: url('/gameplay.png');
-        background-size: cover;
-        background-position: center;
-        border-radius: 7px;
-        padding: 25px;
-
-        width: calc(33.33% - 15px);
-        height: 250px;
-
-        .link-test {
-            position: relative;
-
-            top: 62%; 
-            right: 10px;
-            color: #ffffff;
-            text-decoration: none;
-            background-color: #0f0f0f;
-            padding: 10px;
-            border-radius: 7px;
-        }
-
-        img {
-            position: relative;
-            top: 50%;
-            left: 90%;
-            width: 50px;
-            height: auto;
-        };
-    }
-
-    .project-ct {
-        background-image: url('/shop.png');
-        background-size: cover;
-        background-position: center;
-        border-radius: 7px;
-        padding: 25px;
-
-        width: calc(33.33% - 15px);
-        height: 250px;
-
-        .link-test {
-            position: relative;
-
-            top: 62%; 
-            right: 10px;
-            color: #ffffff;
-            text-decoration: none;
-            background-color: #0f0f0f;
-            padding: 10px;
-            border-radius: 7px;
-        }
-    }
-
-    .project-mt {
-        background-image: url('/showcase.png');
-        background-size: cover;
-        background-position: center;
-        border-radius: 7px;
-        padding: 25px;
-
-        width: calc(33.33% - 15px);
-        height: 250px;
-
-        .link-test {
-            position: relative;
-
-            top: 62%; 
-            right: 10px;
-            color: #ffffff;
-            text-decoration: none;
-            background-color: #0f0f0f;
-            padding: 10px;
-            border-radius: 7px;
-        }
-    }
+    gap: 10px;
 }
-
-.notice {
-}
-
-.success {
-    background: #058d0042 !important;
-    border: 1px solid #ffffff3b;
+.tag-lang-csharp {
+    aspect-ratio: 1 / 1;
+    width: 30px;
 }
