@@ -1,8 +1,6 @@
 @import url('https://cdn.jacobchartier.com/styles/layouts/page-sidenav.css');
 @import url('https://cdn.jacobchartier.com/styles/backgrounds/gradient-blue-red.css');
 
-/* Experience section styling */
-
 section {
     header {
         h1 {
@@ -16,8 +14,35 @@ section {
             gap: 15px;
         }
     }
+
+    .sub-section {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        .container {
+            .left { float: left; }
+            .right { 
+                float: right; 
+                text-align: right;
+            }
+        }
+    }
 }
 
+.secondary-text {
+    color: var(--secondary-color);
+    font-size: 15px;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+
+    a {
+        margin: 0;
+    }
+}
 
 .btn-text {
     border-style: none;
