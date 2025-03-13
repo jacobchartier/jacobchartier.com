@@ -6,10 +6,16 @@ document.getElementById("btn-toggle-academic").addEventListener("click", toggleA
 
 function toggleAcademic() {
     academicContainer.classList.remove('hidden');
+    document.getElementById("btn-toggle-professionnal").style.textDecoration = "none";
+
     professionnalContainer.classList.add('hidden');
+    document.getElementById("btn-toggle-academic").style.textDecoration = "underline";
 }
 
 function toggleProfessionnal() {
     professionnalContainer.classList.remove('hidden');
+    document.getElementById("btn-toggle-professionnal").style.textDecoration = "underline";
+
     academicContainer.classList.add('hidden');
+    document.getElementById("btn-toggle-academic").style.textDecoration = "none";
 }

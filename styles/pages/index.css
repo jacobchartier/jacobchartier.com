@@ -1,3 +1,5 @@
+@import url('https://cdn.jacobchartier.com/styles/layouts/components-profile.css');
+
 @import url('https://cdn.jacobchartier.com/styles/layouts/page-sidenav.css');
 @import url('https://cdn.jacobchartier.com/styles/backgrounds/gradient-blue-red.css');
 
@@ -82,12 +84,11 @@ section {
     padding: 10px;
 
     h4 {
-        font-size: 24px;
     }
 }
 
 .pf {
-    background: linear-gradient(45deg, #000133, #460000);
+    background-image: url('/portfolio_placeholder.png');
 }
 
 .ct {
