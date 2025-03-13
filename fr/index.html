@@ -12,8 +12,8 @@
         
         <link rel="stylesheet" href="/styles/pages/index.css">
 
-        <script type="module" src="https://cdn.jacobchartier.com/scripts/load-components.js"></script>
-        <script src="/scripts/charts.js" defer></script>
+        <script type="module" src="https://cdn.jacobchartier.com/scripts/load-components.js" defer></script>
+        <script src="/scripts/landing-page.js" defer></script>
 
         <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
     </head>
@@ -42,12 +42,12 @@
                 <header>
                     <h1>Expérience</h1>
                     <div class="filters">
-                        <button class="btn-text">Professionnel</button>
-                        <button class="btn-text">Académique</button>
+                        <button id="btn-toggle-professionnal" class="btn-text">Professionnel</button>
+                        <button id="btn-toggle-academic" class="btn-text">Académique</button>
                     </div>
                 </header>
-                <div id="experience-professionnal" class="sub-section active">
-                    <div class="container">
+                <div id="experience-professionnal" class="sub-section">
+                    <div class="container hidden">
                         <div class="left">
                             <h4>Stagiaire</h4>
                             <p class="secondary-text">ParaNoya Studios</p>
@@ -79,8 +79,8 @@
                     </div>
                 </div>
                 
-                <div id="experience-academic" class="sub-section">
-                    <div class="container">
+                <div id="experience-academic" class="sub-section hidden">
+                    <div class="container hidden">
                         <div class="left">
                             <h4>BAC - Génie logiciel</h4>
                             <p class="secondary-text">École des Technologies Supérieure</p>
@@ -116,14 +116,15 @@
             <section id="projects">
                 <header>
                     <h1>Projets</h1>
-                    <div class="filters">
+                    <div class="filters hidden">
                         <button class="btn-icon"><i class="fa-solid fa-filter"></i></button>
                     </div>
                 </header>
-                <p>Découvrez mes créations, allant de jeux en 2D et 3D à des systèmes complexes de gameplay et d’inventaire. Chaque projet est l’occasion d’explorer de nouvelles mécaniques et d’optimiser l’expérience utilisateur. Que ce soit avec Unity ou mon propre moteur en C#, j’aime repousser les limites du développement pour donner vie à des mondes immersifs et interactifs.</p>
-
-                
+                <p>Découvrez mes créations, allant de jeux en 2D et 3D à des systèmes complexes de gameplay et d'inventaire. Chaque projet est l'occasion d'explorer de nouvelles mécaniques et d'optimiser l'expérience utilisateur. Que ce soit avec Unity ou mon propre moteur en C#, j'aime repousser les limites du développement pour donner vie à des mondes immersifs et interactifs.</p>
                 <div class="projects-layout">
+                    <div class="card pf">
+                        <h4>Portfolio</h4>
+                    </div>
                     <div class="card ct">
                         <h4>Connection Terminated</h4>
                     </div>
@@ -137,11 +138,6 @@
                         <h4>The Last Bite</h4>
                     </div>
                 </div>
-            </section>
-
-            <section id="testimonial">
-                <h1>Témoignages</h1>
-                <p>Bientot disponible!</p>
             </section>
         </main>
 

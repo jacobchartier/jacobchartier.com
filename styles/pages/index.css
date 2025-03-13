@@ -30,6 +30,10 @@ section {
     }
 }
 
+.hidden {
+    display: none !important;
+}
+
 .secondary-text {
     color: var(--secondary-color);
     font-size: 15px;
@@ -44,6 +48,14 @@ section {
     }
 }
 
+.btn-text:hover {
+    color: rgb(214, 214, 214);
+}
+
+.btn-text:active {
+    color: #aaaaaa;
+}
+
 .btn-text {
     border-style: none;
     background: none;
@@ -54,21 +66,12 @@ section {
     font-weight: 700;
 }
 
-
-
-
-
-
-
 .projects-layout {
     display: grid;
     max-width: 100%;
     grid-template-columns: repeat(3, 1fr);
     gap: 1.5rem;
 }
-
-
-
 
 .card {
     background-size: cover;
@@ -81,6 +84,10 @@ section {
     h4 {
         font-size: 24px;
     }
+}
+
+.pf {
+    background: linear-gradient(45deg, #000133, #460000);
 }
 
 .ct {
