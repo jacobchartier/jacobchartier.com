@@ -83,28 +83,45 @@ section {
     aspect-ratio: 16 / 9;
     padding: 10px;
 
-    h4 {
+    
+    transition: transform 0.2s;
+
+    .links {
+        display: flex;
+        gap: 10px;
+    }
+
+    .card-link {
+        border: 1px solid var(--primary-color);
+        border-radius: 5px;
+        padding: 7px;
     }
 }
 
-.pf {
-    background-image: url('/portfolio_placeholder.png');
+.portfolio-background {
+    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.75)), url('/portfolio_placeholder.png');
 }
 
-.ct {
-    background-image: url('/shop.png');
+.connectionterminated-background {
+    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.75)), url('/shop.png');
+
 }
 
-.mt {
-    background-image: url('/showcase.png');
+.multiplayertest-background {
+    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.75)), url('/showcase.png');
 }
 
-.rs {
-    background-image: url('/gameplay.png');
+.rythmicslash-background {
+    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.75)), url('/gameplay.png');
 }
 
-.tlb {
-    background-image: url('/gameplay2.png');
+.thelastbite-background {
+    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.75)), url('/gameplay2.png');
+}
+
+.card:hover {
+    transform: scale(1.02);
+    transition: transform 0.2s;
 }
 
 .lang-tags {
