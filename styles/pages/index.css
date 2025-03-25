@@ -75,27 +75,11 @@ section {
     gap: 1.5rem;
 }
 
-.card {
-    background-size: cover;
+.portfolio-background, .connectionterminated-background, .multiplayertest-background, .rythmicslash-background, .thelastbite-background {
+    max-height: 250px;
+
     background-position: center;
-    border-radius: 15px;
-    height: auto;
-    aspect-ratio: 16 / 9;
-    padding: 10px;
-
-    
-    transition: transform 0.2s;
-
-    .links {
-        display: flex;
-        gap: 10px;
-    }
-
-    .card-link {
-        border: 1px solid var(--primary-color);
-        border-radius: 5px;
-        padding: 7px;
-    }
+    background-size: cover;
 }
 
 .portfolio-background {
