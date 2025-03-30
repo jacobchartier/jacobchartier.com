@@ -83,24 +83,24 @@ section {
 }
 
 .portfolio-background {
-    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.75)), url('/portfolio_placeholder.png');
+    background-image: linear-gradient(#00000000, #000000), url('https://cdn.jacobchartier.com/resources/images/banners/portfolio-banner.png');
 }
 
 .connectionterminated-background {
-    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.75)), url('/shop.png');
+    background-image: linear-gradient(#00000000, #000000), url('https://cdn.jacobchartier.com/resources/images/banners/connectionterminated-banner.png');
 
 }
 
 .multiplayertest-background {
-    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.75)), url('/showcase.png');
+    background-image: linear-gradient(#00000000, #000000), url('https://cdn.jacobchartier.com/resources/images/banners/multiplayertest-banner.png');
 }
 
 .rythmicslash-background {
-    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.75)), url('/gameplay.png');
+    background-image: linear-gradient(#00000000, #000000), url('https://cdn.jacobchartier.com/resources/images/banners/rythmicslash-banner.png');
 }
 
 .thelastbite-background {
-    background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.75)), url('/gameplay2.png');
+    background-image: linear-gradient(#00000000, #000000), url('https://cdn.jacobchartier.com/resources/images/banners/thelastbite-banner.png');
 }
 
 .card:hover {

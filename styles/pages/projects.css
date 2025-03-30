@@ -51,24 +51,24 @@ section {
 }
 
 .portfolio-background {
-    background-image: linear-gradient(#0c0c0c00, #0c0c0c), url('/portfolio_placeholder.png');
+    background-image: linear-gradient(#00000000, #0c0c0c), url('https://cdn.jacobchartier.com/resources/images/banners/portfolio-banner.png');
 }
 
 .connectionterminated-background {
-    background-image: linear-gradient(#0c0c0c00, #0c0c0c), url('/shop.png');
+    background-image: linear-gradient(#00000000, #0c0c0c), url('https://cdn.jacobchartier.com/resources/images/banners/connectionterminated-banner.png');
 
 }
 
 .multiplayertest-background {
-    background-image: linear-gradient(#0c0c0c00, #0c0c0c), url('/showcase.png');
+    background-image: linear-gradient(#00000000, #0c0c0c), url('https://cdn.jacobchartier.com/resources/images/banners/multiplayertest-banner.png');
 }
 
 .rythmicslash-background {
-    background-image: linear-gradient(#0c0c0c00, #0c0c0c), url('/gameplay.png');
+    background-image: linear-gradient(#00000000, #0c0c0c), url('https://cdn.jacobchartier.com/resources/images/banners/rythmicslash-banner.png');
 }
 
 .thelastbite-background {
-    background-image: linear-gradient(#0c0c0c00, #0c0c0c), url('/gameplay2.png');
+    background-image: linear-gradient(#00000000, #0c0c0c), url('https://cdn.jacobchartier.com/resources/images/banners/thelastbite-banner.png');
 }
 
 .lang-tags {
