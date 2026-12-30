@@ -1,51 +1,118 @@
-body {
-    background: linear-gradient(45deg, #0004ff, #ff0000) fixed;
-    max-width: 100vw;
+@import url('https://cdn.jacobchartier.com/styles/layouts/components-profile.css');
 
-    nav {
-        background: #ffffff00;
-    }
+@import url('https://cdn.jacobchartier.com/styles/layouts/page-sidenav.css');
+@import url('https://cdn.jacobchartier.com/styles/backgrounds/gradient-blue-red.css');
 
-    main {
-        background: #000000DA;
-        backdrop-filter: blur(20px);
-
-        padding: 100px 5vw;
-
-        section {
-            margin: 20px 0;
-            width: 100%;
-            padding: 25px;
-            border: 1px solid #ffffff13;
-            border-radius: 15px;
-            background: #0f0f0f;
-            backdrop-filter: blur(20px);
-            box-shadow: 5px 5px 10px #000000;
-
-            h1 {
-                font-family: 'Fira Sans';
-                color: #ffffff
-            }
+section {
+    header {
+        h1 {
+            float: left;
         }
 
-        #test {
-            margin: 20px 0;
-            width: 100%;
-            padding: 25px;
-            border: 1px solid #ffffff13;
-            border-radius: 15px;
-            background: #0d0e1f;
-            backdrop-filter: blur(20px);
-            box-shadow: 5px 5px 10px #000000;
+        div.filters {
+            float: right;
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+        }
+    }
 
-            h1 {
-                font-family: 'Fira Sans';
-                color: #ffffff
+    .sub-section {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        .container {
+            .left { float: left; }
+            .right { 
+                float: right; 
+                text-align: right;
             }
         }
     }
 }
 
-footer {
-    width: 100%;
+.hidden {
+    display: none !important;
+}
+
+.secondary-text {
+    color: var(--secondary-color);
+    font-size: 15px;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+
+    a {
+        margin: 0;
+    }
+}
+
+.btn-text:hover {
+    color: rgb(214, 214, 214);
+}
+
+.btn-text:active {
+    color: #aaaaaa;
+}
+
+.btn-text {
+    border-style: none;
+    background: none;
+
+    color: var(--primary-color);
+    font-family: var(--primary-font);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.projects-layout {
+    display: grid;
+    max-width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.portfolio-background, .connectionterminated-background, .multiplayertest-background, .rythmicslash-background, .thelastbite-background {
+    max-height: 250px;
+
+    background-position: center;
+    background-size: cover;
+}
+
+.portfolio-background {
+    background-image: linear-gradient(#00000000, #000000), url('https://cdn.jacobchartier.com/resources/images/banners/portfolio-banner.png');
+}
+
+.connectionterminated-background {
+    background-image: linear-gradient(#00000000, #000000), url('https://cdn.jacobchartier.com/resources/images/banners/connectionterminated-banner.png');
+
+}
+
+.multiplayertest-background {
+    background-image: linear-gradient(#00000000, #000000), url('https://cdn.jacobchartier.com/resources/images/banners/multiplayertest-banner.png');
+}
+
+.rythmicslash-background {
+    background-image: linear-gradient(#00000000, #000000), url('https://cdn.jacobchartier.com/resources/images/banners/rythmicslash-banner.png');
+}
+
+.thelastbite-background {
+    background-image: linear-gradient(#00000000, #000000), url('https://cdn.jacobchartier.com/resources/images/banners/thelastbite-banner.png');
+}
+
+.card:hover {
+    transform: scale(1.02);
+    transition: transform 0.2s;
+}
+
+.lang-tags {
+    display: flex;
+    gap: 10px;
+}
+.tag-lang-csharp {
+    aspect-ratio: 1 / 1;
+    width: 30px;
 }
