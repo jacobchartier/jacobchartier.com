@@ -25,7 +25,10 @@ section {
         .container {
             .left { float: left; }
             .right { 
-                float: right; 
+                float: right;
+            }
+
+            .right-text {
                 text-align: right;
             }
         }
